@@ -1,0 +1,73 @@
+{
+  "Europe": {
+    "By Door Type": {},
+    "By Automation Level": {},
+    "By Material": {
+      "Metal Doors": {
+        "Steel": {},
+        "Aluminum": {},
+        "Stainless Steel": {}
+      },
+      "Fabric and Flexible Materials": {
+        "PVC": {},
+        "Polyester Reinforced Fabric": {}
+      }
+    },
+    "By End-use Industry": {
+      "Logistics and Warehousing": {
+        "Distribution Centers": {},
+        "Cold Storage Facilities": {},
+        "E-commerce Fulfillment Centers": {}
+      },
+      "Manufacturing and Industrial Plants": {
+        "Heavy Manufacturing": {},
+        "Light Manufacturing": {},
+        "Assembly Plants": {}
+      },
+      "Food and Beverage": {
+        "Food Processing Plants": {},
+        "Beverage Production Facilities": {},
+        "Cold Chain Storage": {}
+      },
+      "Pharmaceuticals and Healthcare": {
+        "Pharmaceutical Manufacturing": {},
+        "Medical Device Facilities": {},
+        "Cleanroom Environments": {}
+      },
+      "Aviation and Aerospace": {
+        "Aircraft Hangars": {},
+        "Maintenance Facilities": {}
+      },
+      "Energy and Utilities": {
+        "Power Plants": {},
+        "Substations": {}
+      },
+      "Retail and Commercial Industrial Spaces": {
+        "Large Retail Outlets": {},
+        "Service Centers": {}
+      }
+    },
+    "By Distribution Channel": {
+      "Direct Sales": {
+        "Manufacturer-Owned Showrooms": {},
+        "Online Marketplace": {}
+      },
+      "Indirect Sales": {
+        "Distributors": {},
+        "System Integrators": {},
+        "Wholesale/Retail Partners": {}
+      }
+    },
+    "By Country": {
+      "Europe": {
+        "Germany": {},
+        "U.K.": {},
+        "Italy": {},
+        "France": {},
+        "Spain": {},
+        "Russia": {},
+        "Rest of Europe": {}
+      }
+    }
+  }
+}
